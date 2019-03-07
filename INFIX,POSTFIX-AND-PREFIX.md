@@ -31,5 +31,7 @@ Operators are written before their operands. The expressions given above are equ
 
 # SOURCES
 http://www.cs.man.ac.uk/~pjj/cs212/fix.html
+
 https://www.geeksforgeeks.org/theory-of-computation-conversion-from-nfa-to-dfa/
+
 Lecture slides by Ian McLoughlin
