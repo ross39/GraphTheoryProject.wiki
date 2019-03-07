@@ -20,4 +20,5 @@ Because the "+" is to the left of the "*" in the example above, the addition mus
 For example, the "+" above uses the "B" and "C". We can add (totally unnecessary) brackets to make this explicit:
 
 `( (A (B C +) *) D /)`
+
 Thus, the "*" uses the two values immediately preceding: "A", and the result of the addition. Similarly, the "/" uses the result of the multiplication and the "D".
