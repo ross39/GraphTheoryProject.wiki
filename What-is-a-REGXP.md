@@ -4,3 +4,9 @@ A regular expression (regex or regexp for short) is a special text string for de
 
 ## Below is an image 
 [](images.githubusercontent.com/20873258/54821905-72bad700-4c9b-11e9-8302-df757b519ae1.jpg))
+
+
+##Sources
+https://en.wikipedia.org/wiki/Regular_expression
+
+Lecture slides
