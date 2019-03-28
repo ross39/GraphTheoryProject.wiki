@@ -22,4 +22,6 @@ This file is responsible for running the project. To start, simply use
 
 I called this file handler as it handles all the difficult operations. The initial part of the file contains two classes called state and nfa. State is used to set up and store the state of the nfa(Non-deterministic Finite Automaton). The class nfa is used to set up the nfa.
 
-The def(function) called postfixNfa takes in a postfix string and creates small nfa's, and then combines them to create a large nfa that accepts the language
+The def(function) called postfixNfa takes in a postfix string and creates small nfa's, and then combines them to create a large nfa that accepts the language. It uses a stack to push and pop the nfa's. In the end we're left with one big nfa which can be used to determine if we accept the string or not
+
+`A.B.C == ABC(Accept)`
