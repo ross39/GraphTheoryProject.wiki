@@ -12,4 +12,14 @@ The reason for this is that the expression becomes far easier to compute due to 
 
 # Runner.py
 
-This file is responsible for running the project. To start, simply use `Python3 Runner.py`. I had to use python3 to specify I wanted python3 as I have two different versions of python on my machine
+This file is responsible for running the project. To start, simply use 
+
+`Python3 Runner.py`
+
+ I had to use python3 to specify I wanted python3 as I have two different versions of python on my machine.
+
+# handler.py
+
+I called this file handler as it handles all the difficult operations. The initial part of the file contains two classes called state and nfa. State is used to set up and store the state of the nfa(Non-deterministic Finite Automaton). The class nfa is used to set up the nfa.
+
+The def(function) called postfixNfa takes in a postfix string and creates small nfa's, and then combines them to create a large nfa that accepts the language
