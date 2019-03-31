@@ -3,7 +3,8 @@
 A regular expression (regex or regexp for short) is a special text string for describing a search pattern. You can think of regular expressions as a powerful searcch or a wildcard on steriods . You are probably familiar with wildcard notations such as .txt to find all text files in a file manager. The regex equivalent is ^..txt$.
 
 ## Below is an image 
-[](images.githubusercontent.com/20873258/54821905-72bad700-4c9b-11e9-8302-df757b519ae1.jpg))
+![REGXP](https://user-images.githubusercontent.com/20873258/55291745-2e85b000-53da-11e9-85b9-e29fd85523b2.jpg)
+
 
 
 ## Sources
