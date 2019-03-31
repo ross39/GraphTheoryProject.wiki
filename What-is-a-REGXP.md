@@ -12,6 +12,7 @@ We can use Regular Expressions to search large volumes of text for certain patte
 
 ## Sources
 https://en.wikipedia.org/wiki/Regular_expression
+
 https://blog.patricktriest.com/you-should-learn-regex/
 
 Lecture slides
